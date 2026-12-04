@@ -1,6 +1,6 @@
 # Editorial ledger — Thursday 3 December 2026
 
-Only sources supplied in research_v2.md and iter2_report.md are used. No network research was performed. The 25-story count is 3 leads + 10 cards + 9 also briefs + 3 exclusive numbers. DATE CHECK repeats these stories or supplies earlier context; it adds zero to the count. Regions are editorial coverage areas: Eastern Europe, Baltic, Western Europe, East Asia, Southeast Asia, South Asia, Arabian Peninsula, Levant, West Africa, Caribbean, North America, global, space.
+This ledger follows the current Iter 6 main.ts. Only sources supplied in research_v2.md, research_v3.md and the existing Iter 2 ledger's iter2_report.md references are used. No network research was performed for this documentation update. The 34-story count is 3 leads + 10 cards + 18 also-list briefs (14–31) + 3 exclusive numbers (32–34) in the IN NUMBERS strip. Its other three numbers repeat the Kyiv, climate and India stories. DATE CHECK repeats these stories or supplies earlier context; it adds zero to the count. All event/report dates below are in 2026 unless stated otherwise. Regions are editorial coverage areas; the additions extend coverage to Australia, Papua, Central and Southern Africa, and South America.
 
 ## Leads (1–3)
 1. **Kyiv** — AP, 3 Dec 08:55 / 14:55 UTC. Thursday: four killed at an Obolon mall, a fifth elsewhere. Wednesday 2 Dec: 24 killed across Ukraine, including 10 Kyiv and six Kharkiv; 90 injured; German embassy and National Opera damaged. Use four at mall and label Wednesday's national 24 explicitly. AP links: https://apnews.com/article/c46876006df0b3579938a48d934652c6 and https://apnews.com/article/9ebbef09d4ca66ea430ace66fef8cfc1 .
@@ -19,7 +19,7 @@ Only sources supplied in research_v2.md and iter2_report.md are used. No network
 12. **Nepal** — TOI 3 Dec 15:42 IST: August flood missing 3,915 declared dead; official toll 5,366. https://timesofindia.indiatimes.com/world/south-asia/nepal-declares-3915-missing-people-dead-after-august-floods-official-toll-now-5366/articleshow/136412585.cms .
 13. **Huang** — AP / Senate Banking 3 Dec: public Senate hearing after about 12h House questioning 2 Dec. https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634 ; https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf .
 
-## Nine also briefs (14–22), verified by coordinator in research_v2.md
+## Eighteen also-list briefs (14–31), verified by coordinator in research_v2.md and research_v3.md
 14. Malaysia: High Court Kuala Lumpur fully acquits Muhyiddin of sedition 3 Dec after AGC withdrawal following Sultan Pahang pardon. Source: coordinator's verified Malaysia item; source URL not supplied.
 15. Sri Lanka: DMC 2 Dec snapshot 355 dead / 366 missing; rising toll following Ditwah landfall 28–29 Nov. Keep 2 Dec label; not current final toll.
 16. Chess: Geneva 3 Dec, Game 8 starts 14:00 UTC, draw in 41 moves; Sindarov leads Gukesh 5–3. FIDE (source name in supplied comparison/research), coordinator verified time/result.
@@ -29,11 +29,20 @@ Only sources supplied in research_v2.md and iter2_report.md are used. No network
 20. Epstein bill: Senate unanimously passes Act II Wednesday 2 Dec; House 419–4 Tuesday 1 Dec; awaits Trump signature Thursday. Coordinator verified DATE CHECK item 6; Congress.
 21. AR-15 bans: Supreme Court split Wednesday 2 Dec on CT / Cook County bans; ruling due by June. Coordinator verified DATE CHECK item 9; Supreme Court.
 22. South Korea exports: pass $1T Tuesday 1 Dec. Clearly labelled earlier milestone, Thursday context, no invented Thursday event. Coordinator verified DATE CHECK item 5; source URL absent.
+23. **Australia / Mackay** — Geoscience Australia / ABC, 3 Dec: M5.3 offshore Lindeman/Smith Islands quake at 12:21 local / 02:21 UTC, depth 5km; no tsunami and no injuries. Event and report date: Thursday 3 Dec. Source names supplied in research_v3.md; no source URL supplied.
+24. **Papua** — AP, reported Thursday 3 Dec: Wednesday 2 Dec unrest left six killed in Jayapura and 11 bodies found in Paniai, 17 in total. Violence is explicitly dated 2 Dec rather than presented as a new Thursday event. Source supplied in research_v3.md; no source URL supplied.
+25. **South Korea / retirement bill** — Aju Press / SEDaily, Thursday 3 Dec: bill filed to raise retirement age from 60 to 65 by 2037, starting at 61 in 2029 and adding one year every two years. This is a proposed bill, not an enacted age increase. Event and report date: 3 Dec. Source names supplied in research_v3.md; no source URL supplied.
+26. **Philippines / Sara Duterte** — BusinessWorld / PNA, Thursday 3 Dec: Supreme Court orders Senate to answer Sara Duterte's suit over the impeachment vote threshold, from 16 to 14. Event and report date: 3 Dec. Source names supplied in research_v3.md; no source URL supplied.
+27. **Japan / Type-25** — Kyodo, Thursday 3 Dec: launchers moved into Camp Kamifurano, Hokkaido, early that day; formal deployment scheduled for 11 Dec. The movement and future deployment are separately dated. Source supplied in research_v3.md; no source URL supplied.
+28. **DR Congo / FRN-M23** — CPJ / AP, reported Thursday 3 Dec: Luvungi fell 30 Nov and Lemera 1 Dec; thousands fled to Burundi. Earlier advances are explicitly dated rather than presented as Thursday captures. Source names supplied in research_v3.md; no source URL supplied.
+29. **Bangladesh / Hasina** — PTI / AFP / Malay Mail, Thursday 3 Dec: Hasina delays her planned return from 16 Dec to any day by 31 Dec. Announcement and report date: 3 Dec; the return remains a future plan. Source names supplied in research_v3.md; no source URL supplied.
+30. **Argentina / Vicuña** — BHP / Morningstar, Thursday 3 Dec: BHP and Lundin approve Stage 1 of the $8.7bn Vicuña copper mine. Approval and report date: 3 Dec. Source names supplied in research_v3.md; no source URL supplied.
+31. **Malawi / fuel donation** — Zambian Observer / NewsDay, Thursday 3 Dec: Zimbabwe donates 200,000 litres of fuel, comprising 100,000 litres of petrol and 100,000 litres of diesel; tankers expected the following week. Donation announcement and report date: 3 Dec, not a claim of delivery that day. Source names supplied in research_v3.md; no source URL supplied.
 
-## Three exclusive strip stories (23–25)
-23. Brent: Reuters 3 Dec 02:05 GMT, February contract $95.53/bbl, up 20c, third day higher. IRGC claims mines hit five tankers in 48h; claim omitted from graphic to avoid visual clutter.
-24. California: WPC/NWS, 1–2 Dec atmospheric river; Thousand Oaks 10.11–10.37in, rounded 10.3. LA / Ventura emergency; storm eased 2 Dec, coverage 3 Dec. A 72-year-old dead/missing Lake Sherwood; omit ambiguous status from graphic.
-25. Fort Hood: 10th Circuit lifts stay 2 Dec; execution reset Saturday 5 Dec 13:00 CT, not Thursday 3 Dec. Emergency Supreme Court appeal 2 Dec. Source: court / coordinator verified Fort Hood item, no URL supplied.
+## Three exclusive IN NUMBERS strip stories (32–34)
+32. Brent: Reuters 3 Dec 02:05 GMT, February contract $95.53/bbl, up 20c, third day higher. IRGC claims mines hit five tankers in 48h; claim omitted from graphic to avoid visual clutter. Source name supplied in research_v2.md; no source URL supplied.
+33. California: WPC/NWS, 1–2 Dec atmospheric river; Thousand Oaks 10.11–10.37in, rounded 10.3 inches (10.3 IN in the strip). LA / Ventura emergency; storm eased 2 Dec, coverage 3 Dec. A 72-year-old dead/missing Lake Sherwood; omit ambiguous status from graphic. Source names supplied in research_v2.md; no source URL supplied.
+34. Fort Hood: 10th Circuit lifts stay 2 Dec; execution reset Saturday 5 Dec 13:00 CT, not Thursday 3 Dec. Emergency Supreme Court appeal 2 Dec; reset reported in the Thursday briefing. Source: court / coordinator verified Fort Hood item, no URL supplied.
 
 ## DATE CHECK
 Eleven supplied items used, repeated context only: Tue 1 Dec Kim–Xi; Tue 1 Dec UN Lebanon; Tue 1 Dec Estonia; Tue 1 Dec Buffett/Caine; Tue 1 Dec Korea exports; Wed 2 Dec Epstein Senate; Wed 2 Dec Fort Hood stay; Wed 2 Dec Huang House; Wed 2 Dec AR-15 hearing; Tue–Wed 1–2 Dec California; Ditwah 28–29 Nov. Calendar correction: 29 Nov 2026 is Sunday, so use 'Sun 29 Nov' rather than the supplied typo 'Sat 29 Nov'. No added news fact.

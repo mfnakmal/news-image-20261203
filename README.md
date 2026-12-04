@@ -6,7 +6,7 @@
 
 Three live repository badges are declared above; their remote responses were not fetched in the offline build session.
 
-A deterministic, entirely code-drawn editorial page: 25 sourced stories across 13 coverage areas. Three lead scenes, ten illustrated cards, nine brief items, three exclusive numerical stories and eleven date comparisons. Earlier events are explicitly dated. Drawings are illustrations, not photographs.
+A deterministic, entirely code-drawn editorial page: 34 sourced stories across 13 coverage areas. Three lead scenes, ten illustrated cards, eighteen brief items, three exclusive numerical stories and eleven date comparisons. Earlier events are explicitly dated. Drawings are illustrations, not photographs.
 
 Run with Node 22. No installation, network, fonts or external runtime dependencies:
 
